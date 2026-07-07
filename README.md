@@ -93,3 +93,5 @@ Python gets the most accurate analysis because we use the built-in `ast` module 
 - **bcrypt** — password hashing
 - **requests** — GitHub API calls
 - **pygments** — syntax highlighting helpers
+
+🔗 Live Demo: https://codelens-ltygmnbmataqqc9fwejmww.streamlit.app/
