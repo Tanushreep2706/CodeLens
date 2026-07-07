@@ -1,0 +1,25 @@
+# Never commit real secrets
+.env
+.streamlit/secrets.toml
+
+# User data and review history
+data/
+
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# OS clutter
+.DS_Store
+Thumbs.db
+
+# Editor noise
+.vscode/
+.idea/
