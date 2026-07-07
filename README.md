@@ -83,24 +83,6 @@ Python gets the most accurate analysis because we use the built-in `ast` module 
 
 ---
 
-## Current limitations
-
-- **Public repos only** — no GitHub authentication, so private repos won't work
-- **Files under 500 lines work best** — longer files get skipped when fetching from GitHub (uploaded files still process but with less precision)
-- **Free tier rate limits** — Gemini's free tier allows 20 requests/day. A repo with 15 files might use up your daily quota. Larger repos work better if you have a paid API key
-- **Non-Python analysis is less precise** — regex can't understand code the way `ast` does, so JS/Java/Go boundary detection occasionally misses some functions
-
----
-
-## What I'd add with more time
-
-- Export report as PDF
-- Side-by-side diff view showing original vs fixed code
-- Support for private GitHub repos via personal access token
-- Persistent storage with a real database (currently uses local JSON files)
-- Webhook integration — trigger a review automatically on every git push
-
----
 
 ## Tech stack
 
